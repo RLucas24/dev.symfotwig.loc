@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@symfony/webpack-encore": "^6.0.0",
+    "css-loader": "^7.1.4",
+    "sass": "^1.99.0",
+    "sass-loader": "^16.0.7",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.2",
+    "webpack-notifier": "^1.15.0"
+  },
+  "scripts": {
+    "dev-server": "encore dev-server",
+    "dev": "encore dev",
+    "watch": "encore dev --watch",
+    "build": "encore production"
+  },
+  "name": "dev.symfotwig.loc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT"
+}
